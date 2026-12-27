@@ -15,17 +15,17 @@
   abbr = {NeurIPS}
 }
 
-@article{tomov2026calibration,
-  title = {Task-Aware Calibration: Provably Optimal Decoding in {LLM}s},
+@inproceedings{tomov2027calibrated,
+  title = {Task Calibrated Decoding: Improving Black-Box {LLM}s with In-Domain Data},
   author = {Tomov, Tim and Fuchsgruber, Dominik and Verma, Rajeev and G{\"u}nnemann, Stephan},
-  journal = {arXiv preprint arXiv:2605.10202},
-  year = {2026},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year = {2027},
   abstract = {LLM decoding often relies on the model's predictive distribution to generate an output. Consequently, misalignment with respect to the true generating distribution leads to suboptimal decisions in practice. While a natural solution is to calibrate the model's output distribution, for LLMs, this is ill-posed at the combinatorially vast level of free-form language. We address this by building on the insight that in many tasks, these free-form outputs can be interpreted in a semantically meaningful latent structure, for example, discrete class labels, integers, or sets. We introduce task calibration as a paradigm to calibrate the model's predictive distribution in the task-induced latent space. We apply a decision-theoretic result to show that Minimum Bayes Risk (MBR) decoding on the task-calibrated latent distribution is the optimal decoding strategy on latent model beliefs. Empirically, it consistently improves generation quality across different tasks and baselines. We also introduce Task Calibration Error (TCE), an application-aware calibration metric that quantifies the excess loss due to miscalibration. Our work demonstrates that task calibration enables more reliable model decisions across various tasks and applications.},
   arxiv = {2605.10202},
-  url = {https://arxiv.org/abs/2605.10202},
+  url = {https://openreview.net/forum?id=PyJFsTVQJf},
   selected = {true},
   bibtex_show = {true},
-  abbr = {arXiv}
+  abbr = {ICLR}
 }
 
 @inproceedings{tomov2026task,
